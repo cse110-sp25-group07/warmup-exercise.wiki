@@ -1,5 +1,3 @@
-### Dealer Logic
-
 ### Specs
 * Build the core blackjack gameplay
 * Dealer AI
