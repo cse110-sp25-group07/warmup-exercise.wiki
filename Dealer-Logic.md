@@ -11,15 +11,15 @@
 
 ### Design
 Notes: Deck should already be initialized by Deck Logic Team
-1. Player bets some amount of money and presses the *play* button
+1. Player bets some amount of money and presses the **play** button
 2. Pull 2 cards for player and dealer
-3. Player either presses the *hit* button or the *stand* button
-   - If *hit*, draw a card
-   - If *stand*, skip
-4. Dealer either *hits* or *stands*
-   - If hand value < 17, *hit*
-   - If hand value >= 17, *stand*
-5. Continue until both players hit *stand*
+3. Player either presses the **hit** button or the **stand** button
+   - If **hit**, draw a card
+   - If **stand**, skip
+4. Dealer either **hits** or **stands**
+   - If hand value < 17, **hit**
+   - If hand value >= 17, **stand**
+5. Continue until both players hit **stand**
 6. Compare cards
    - If one player has a higher hand card value, they win
    - If players have equal hand values, whoever has less cards wins
