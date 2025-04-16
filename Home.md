@@ -1,25 +1,12 @@
-Welcome to the warmup-exercise wiki!
+Welcome to **7 on the Stack's** warmup wiki page!
 
+### [Card UI Team](https://github.com/cse110-sp25-group07/warmup-exercise/wiki/Card-UI-Team)
 
-### Card UI Team -> (Handle the <playing-card> Web Component, animations, and making it beautiful + reusable)
-Luis 
-Tanner
+### [Deck Logic Team](https://github.com/cse110-sp25-group07/warmup-exercise/wiki/Dealer-Logic)
 
-### Deck Logic Team -> (Manage the full deck, shuffling, dealing logic, and interactions with the card components)
-Eric
-Karim
-Graydon
+### [Dealer Logic](https://github.com/cse110-sp25-group07/warmup-exercise/wiki/Deck-Logic-Team)
 
-### Dealer Logic / Blackjack Team -> (Build the core blackjack gameplay: dealer AI, hit/stand rules, and balance/money logic)
-Jonathan
-Preity
-Vishruth
-
-### UX / State / Integration Team (3 people) -> (Build the UI layout, connect components, wire in localStorage, and handle the final polish + demo video + SWOT formatting)
-
-Max
-Ashton
-Guthry
+### [UX/State/Integration](https://github.com/cse110-sp25-group07/warmup-exercise/wiki/UX-State-Integration)
 
 
 
