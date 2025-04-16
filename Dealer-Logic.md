@@ -10,7 +10,7 @@
 * Vishruth
 
 ### Design
-Notes: Deck (and hands?) should already be initialized by Deck Logic Team
+Notes: Deck should already be initialized by Deck Logic Team
 1. Player bets some amount of money and presses the *play* button
 2. Pull 2 cards for player and dealer
 3. Player either presses the *hit* button or the *stand* button
