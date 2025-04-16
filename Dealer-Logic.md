@@ -16,13 +16,13 @@ Notes: Deck should already be initialized by Deck Logic Team
 3. Player either presses the **hit** button or the **stand** button
    - If **hit**, draw a card
    - If **stand**, skip
-4. Dealer either **hits** or **stands**
+4. Continue until player hits **stand**
+5. Dealer **hits** or **stands**
    - If hand value < 17, **hit**
    - If hand value >= 17, **stand**
-5. Continue until both players hit **stand**
 6. Compare cards
    - If one player has a higher hand card value, they win
    - If players have equal hand values, whoever has less cards wins
    - If both have the same cards, draw
 7. Add/subtract money from players
-8. Return to play screen
+8. Repeat bet screen until deck runs out or player loses
